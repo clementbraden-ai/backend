@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymongo
+geopandas
+shapely
+reportlab
+lxml
+requests
+matplotlib
